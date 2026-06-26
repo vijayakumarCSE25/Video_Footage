@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Border Radius</title>
+    <style>
+        h1{
+            text-align: center;
+            font-decoration: bold;
+            color: #000000;
+            font-family: 'Courier New', Courier, monospace;
+        }
+        .box{
+            height: 60vh;
+            width: 60vw;
+            padding: 20px;
+        }
+        .video{
+            height: 60vh;
+            width: 60vw;
+            padding: 20px;
+            /* transform: rotate(-90deg); */
+        }
+        
+    </style>
+</head>
+<body>
+    <h1>Video Footage</h1>
+    <center>
+        <div class="box">
+            <video class="video" muted controls poster="thumbnail.jpg" preload="metadata">
+                <source src="MVI_8962.mp4" type="video/mp4">
+        </video>
+        </div>
+        <div class="box">
+            <video class="video" muted controls poster="thumbnail.jpg" preload="metadata">
+                <source src="MVI_8998.mp4" type="video/mp4">
+        </video>
+        </div>
+    </center>
+    
+</body>
+</html>
